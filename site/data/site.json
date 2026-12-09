@@ -1,0 +1,555 @@
+{
+  "site": {
+    "updated": "2026-12-09",
+    "url": "https://mlizhi.github.io/",
+    "title": {
+      "zh": "马玉凤｜个人学术主页",
+      "en": "Yufeng Ma | Academic Homepage"
+    },
+    "description": {
+      "zh": "马玉凤，北京信息科技大学管理科学与工程学院副教授。主要从事神经符号学习与推理、不确定性量化及可信人工智能研究，面向复杂产品需求分析等场景开展应用研究。",
+      "en": "Yufeng Ma, Associate Professor at Beijing Information Science and Technology University. Research in neuro-symbolic reasoning, uncertainty quantification and trustworthy AI, with applications to complex product requirements analysis."
+    }
+  },
+  "profile": {
+    "name": {
+      "zh": "马玉凤",
+      "en": "Yufeng Ma"
+    },
+    "secondaryName": {
+      "zh": "Yufeng Ma",
+      "en": "马玉凤"
+    },
+    "role": {
+      "zh": "副教授",
+      "en": "Associate Professor"
+    },
+    "school": {
+      "zh": "管理科学与工程学院",
+      "en": "College of Management Science and Engineering"
+    },
+    "university": {
+      "zh": "北京信息科技大学",
+      "en": "Beijing Information Science and Technology University"
+    },
+    "photo": "assets/portrait.jpg",
+    "photoPosition": "top",
+    "focus": {
+      "zh": "人工智能与管理科学交叉研究",
+      "en": "Artificial Intelligence & Management Science"
+    },
+    "intro": [
+      {
+        "zh": "现任北京信息科技大学管理科学与工程学院副教授，获国防科技大学管理科学与工程博士学位，师从谭跃进教授、赵翔教授。曾赴比利时荷语鲁汶大学（KU Leuven）开展国家公派博士联合培养。",
+        "en": "I am an Associate Professor in the College of Management Science and Engineering at Beijing Information Science and Technology University. I received my Ph.D. in Management Science and Engineering from the National University of Defense Technology, supervised by Professors Yuejin Tan and Xiang Zhao. I was a CSC-funded visiting doctoral researcher at KU Leuven, Belgium."
+      },
+      {
+        "zh": "主要从事神经符号学习与推理、不确定性量化及可信人工智能研究，关注复杂决策环境下多源异质信息的知识可靠性、模型预测不确定性及其对决策质量的影响，探索融合数据驱动学习、符号知识推理与概率建模的理论和方法，并面向复杂产品需求分析等场景开展应用研究。",
+        "en": "My research focuses on neuro-symbolic learning and reasoning, uncertainty quantification, and trustworthy artificial intelligence. I study knowledge reliability in heterogeneous information, predictive uncertainty, and their effects on decision quality in complex decision-making environments. I explore theories and methods that integrate data-driven learning, symbolic reasoning, and probabilistic modeling, with applications including requirements analysis for complex products."
+      },
+      {
+        "zh": "主持国家自然科学基金青年科学基金项目（C类），以第一作者发表及录用SCI论文6篇，其中中科院一区TOP期刊论文4篇，代表性研究成果发表于 Advanced Engineering Informatics、Information Sciences、《系统工程学报》等国内外重要学术期刊。",
+        "en": "I am the principal investigator of a National Natural Science Foundation of China Young Scientists Fund project (Category C). I have six first-authored SCI papers published or accepted, including four in CAS Q1 TOP journals. My representative work has appeared in Advanced Engineering Informatics, Information Sciences, the Journal of Systems Engineering, and other academic journals."
+      }
+    ],
+    "photoWidth": 960,
+    "photoHeight": 1440
+  },
+  "research": {
+    "intro": {
+      "zh": "融合数据驱动学习、符号知识推理与概率建模，研究复杂决策中的知识可靠性与不确定性。",
+      "en": "Integrating data-driven learning, symbolic reasoning and probabilistic modeling to study knowledge reliability and uncertainty in complex decisions."
+    },
+    "directions": [
+      {
+        "id": "neurosymbolic",
+        "title": {
+          "zh": "神经符号学习与推理",
+          "en": "Neuro-Symbolic Learning and Reasoning"
+        },
+        "summary": {
+          "zh": "融合神经网络表示学习与符号知识推理，研究知识表示、规则约束与可解释推断。",
+          "en": "Combining neural representation learning with symbolic reasoning to study knowledge representation, rule constraints and interpretable inference."
+        }
+      },
+      {
+        "id": "uncertainty",
+        "title": {
+          "zh": "不确定性量化",
+          "en": "Uncertainty Quantification"
+        },
+        "summary": {
+          "zh": "关注多源信息与模型预测中的不确定性，在已有不确定知识表示研究基础上探索概率建模与校准方法。",
+          "en": "Studying uncertainty in heterogeneous information and model predictions, and extending work on uncertain knowledge representation toward probabilistic modeling and calibration."
+        }
+      },
+      {
+        "id": "trustworthy",
+        "title": {
+          "zh": "可信人工智能",
+          "en": "Trustworthy Artificial Intelligence"
+        },
+        "summary": {
+          "zh": "探索知识可靠性、推理可解释性及模型置信度对复杂决策质量的影响。",
+          "en": "Exploring how knowledge reliability, interpretable reasoning and model confidence affect the quality of complex decisions."
+        }
+      },
+      {
+        "id": "requirements",
+        "title": {
+          "zh": "复杂产品需求智能分析",
+          "en": "Intelligent Requirements Analysis for Complex Products"
+        },
+        "summary": {
+          "zh": "面向复杂产品开发，研究多源需求的知识表示、智能筛选与优先级排序。",
+          "en": "Studying knowledge representation, filtering and prioritization of heterogeneous requirements for complex product development."
+        }
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "nsfc-72601056",
+      "featured": true,
+      "category": {
+        "zh": "国家自然科学基金青年科学基金项目（C类）",
+        "en": "National Natural Science Foundation of China · Young Scientists Fund (Category C)"
+      },
+      "title": {
+        "zh": "面向复杂产品不确定需求的知识图谱神经符号推理方法研究",
+        "en": "Knowledge Graph Neuro-Symbolic Reasoning for Uncertain Requirements of Complex Products"
+      },
+      "number": "72601056",
+      "role": "pi",
+      "principalInvestigator": {
+        "zh": "马玉凤",
+        "en": "Yufeng Ma"
+      },
+      "period": "2027.01—2029.12",
+      "institution": {
+        "zh": "北京信息科技大学",
+        "en": "Beijing Information Science and Technology University"
+      },
+      "status": {
+        "zh": "已获批",
+        "en": "Approved"
+      },
+      "summary": {
+        "zh": "面向复杂产品需求中的模糊性与不确定性，拟研究融合知识图谱、数据驱动学习与符号推理的方法，为需求分析提供方法支持。",
+        "en": "The project will investigate methods that combine knowledge graphs, data-driven learning and symbolic reasoning to support the analysis of vague and uncertain requirements in complex products."
+      }
+    },
+    {
+      "id": "hunan-cx20220043",
+      "featured": false,
+      "category": {
+        "zh": "湖南省研究生科研创新项目",
+        "en": "Hunan Provincial Postgraduate Research Innovation Project"
+      },
+      "title": {
+        "zh": "基于知识推理的高端装备智能制造需求生成方法",
+        "en": "Knowledge Reasoning-Based Requirements Generation for Intelligent Manufacturing of High-End Equipment"
+      },
+      "number": "CX20220043",
+      "role": "pi",
+      "principalInvestigator": {
+        "zh": "马玉凤",
+        "en": "Yufeng Ma"
+      },
+      "period": "2022.09—2025.09",
+      "institution": {
+        "zh": "国防科技大学",
+        "en": "National University of Defense Technology"
+      },
+      "status": {
+        "zh": "已完成",
+        "en": "Completed"
+      },
+      "summary": {
+        "zh": "围绕需求知识表示与推理，研究结合专家知识和多源数据的需求生成方法。",
+        "en": "Investigated requirements generation by combining expert knowledge and heterogeneous data through knowledge representation and reasoning."
+      }
+    }
+  ],
+  "publications": [
+    {
+      "id": "j-aei-2025-103659",
+      "status": "published",
+      "title": "A multi-view contrastive embedding framework for filtering fuzzy requirements of complex products",
+      "authors": [
+        "Yufeng Ma",
+        "Xiang Zhao",
+        "Yajie Dou",
+        "Anastasia Dimou",
+        "Xuemin Duan",
+        "Yuejin Tan"
+      ],
+      "venue": "Advanced Engineering Informatics",
+      "year": 2025,
+      "date": "2025-11",
+      "volume": "68",
+      "issue": "",
+      "part": "B",
+      "pages": "",
+      "articleNumber": "103659",
+      "doi": "10.1016/j.aei.2025.103659",
+      "url": "https://www.sciencedirect.com/science/article/pii/S147403462500552X",
+      "selected": true
+    },
+    {
+      "id": "j-aei-2024-102621",
+      "status": "published",
+      "title": "Requirements prioritization for complex products based on fuzzy associative predicate representation learning",
+      "authors": [
+        "Yufeng Ma",
+        "Yajie Dou",
+        "Xiangqian Xu",
+        "Yuejin Tan",
+        "Kewei Yang"
+      ],
+      "venue": "Advanced Engineering Informatics",
+      "year": 2024,
+      "date": "2024-10",
+      "volume": "62",
+      "issue": "",
+      "part": "A",
+      "pages": "",
+      "articleNumber": "102621",
+      "doi": "10.1016/j.aei.2024.102621",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1474034624002696",
+      "selected": true
+    },
+    {
+      "id": "j-ins-2024-121051",
+      "status": "published",
+      "title": "Integrating adaptive fuzzy embedding with topology and property hypergraphs: Enhancing membership degree-aware knowledge graph reasoning",
+      "authors": [
+        "Yufeng Ma",
+        "Yajie Dou",
+        "Xiangqian Xu",
+        "Yuejin Tan",
+        "Kewei Yang"
+      ],
+      "venue": "Information Sciences",
+      "year": 2024,
+      "date": "2024-09",
+      "volume": "679",
+      "issue": "",
+      "part": "",
+      "pages": "",
+      "articleNumber": "121051",
+      "doi": "10.1016/j.ins.2024.121051",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0020025524009654",
+      "selected": true
+    },
+    {
+      "id": "jsee-2023-000164",
+      "status": "published",
+      "title": "Requirements Ranking Based on Crowd-Sourcing High-End Product USs",
+      "authors": [
+        "Yufeng Ma",
+        "Yajie Dou",
+        "Xiangqian Xu",
+        "Qingyang Jia",
+        "Yuejin Tan"
+      ],
+      "venue": "Journal of Systems Engineering and Electronics",
+      "year": 2024,
+      "date": "2024-02",
+      "volume": "35",
+      "issue": "1",
+      "part": "",
+      "pages": "94-104",
+      "articleNumber": "",
+      "doi": "10.23919/JSEE.2023.000164",
+      "url": "https://www.jseepub.com/EN/10.23919/JSEE.2023.000164",
+      "selected": false
+    },
+    {
+      "id": "j-aei-2023-102329",
+      "status": "published",
+      "title": "Multicriteria requirement ranking based on uncertain knowledge representation and reasoning",
+      "authors": [
+        "Yufeng Ma",
+        "Yajie Dou",
+        "Xiangqian Xu",
+        "Jiang Jiang",
+        "Kewei Yang",
+        "Yuejin Tan"
+      ],
+      "venue": "Advanced Engineering Informatics",
+      "year": 2024,
+      "date": "2024-01",
+      "volume": "59",
+      "issue": "",
+      "part": "",
+      "pages": "",
+      "articleNumber": "102329",
+      "doi": "10.1016/j.aei.2023.102329",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1474034623004573",
+      "selected": true
+    },
+    {
+      "id": "jse-2023",
+      "status": "published",
+      "title": "知识图谱辅助的复杂装备需求感知开发研究",
+      "titleEn": "Knowledge graph-aided requirements-aware development of complex equipment",
+      "authors": [
+        "马玉凤",
+        "豆亚杰",
+        "徐向前",
+        "姜江",
+        "杨克巍",
+        "谭跃进"
+      ],
+      "venue": "系统工程学报",
+      "venueEn": "Journal of Systems Engineering",
+      "year": 2023,
+      "date": "2023-04",
+      "volume": "38",
+      "issue": "2",
+      "pages": "186–194",
+      "articleNumber": "",
+      "doi": "10.13383/j.cnki.jse.2023.02.005",
+      "url": "https://jse.tju.edu.cn/ch/reader/view_abstract.aspx?file_no=20230205&flag=1",
+      "selected": true
+    },
+    {
+      "id": "see-2022",
+      "status": "published",
+      "title": "军事系统工程中的知识图谱应用及研究",
+      "titleEn": "Application and research of knowledge graph in military system engineering",
+      "authors": [
+        "马玉凤",
+        "向南",
+        "豆亚杰",
+        "姜江",
+        "杨克巍",
+        "谭跃进"
+      ],
+      "venue": "系统工程与电子技术",
+      "venueEn": "Systems Engineering and Electronics",
+      "year": 2022,
+      "date": "2022-01",
+      "volume": "44",
+      "issue": "1",
+      "pages": "146–153",
+      "articleNumber": "",
+      "doi": "10.12305/j.issn.1001-506X.2022.01.19",
+      "url": "https://www.sys-ele.com/CN/Y2022/V44/I1/146",
+      "selected": false
+    },
+    {
+      "id": "3487075-3487089",
+      "status": "published",
+      "title": "Automatic Recognition and Segmentation of Composite User Stories Based on Semantic Analysis",
+      "authors": [
+        "Yufeng Ma",
+        "Yajie Dou",
+        "Mengru Wang",
+        "Yitong Wang",
+        "Miao Jiang",
+        "Yanjing Lu"
+      ],
+      "venue": "Proceedings of the 5th International Conference on Computer Science and Application Engineering (CSAE 2021)",
+      "year": 2021,
+      "date": "2021-10-19",
+      "volume": "",
+      "issue": "",
+      "part": "",
+      "pages": "1-7",
+      "articleNumber": "",
+      "doi": "10.1145/3487075.3487089",
+      "url": "https://dl.acm.org/doi/10.1145/3487075.3487089",
+      "selected": false
+    },
+    {
+      "id": "jsee-accepted",
+      "status": "accepted",
+      "title": "A knowledge graph-aided automated requirement modelling approach for complex systems",
+      "authors": [
+        "Yufeng Ma",
+        "Yajie Dou",
+        "Xiangqian Xu",
+        "Jiang Jiang",
+        "Kewei Yang",
+        "Yuejin Tan"
+      ],
+      "venue": "Journal of Systems Engineering and Electronics",
+      "year": null,
+      "date": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "articleNumber": "",
+      "doi": "",
+      "url": "",
+      "selected": false
+    }
+  ],
+  "education": [
+    {
+      "period": {
+        "zh": "现任",
+        "en": "Present"
+      },
+      "institution": {
+        "zh": "北京信息科技大学",
+        "en": "Beijing Information Science and Technology University"
+      },
+      "qualification": {
+        "zh": "副教授",
+        "en": "Associate Professor"
+      },
+      "detail": {
+        "zh": "管理科学与工程学院",
+        "en": "College of Management Science and Engineering"
+      }
+    },
+    {
+      "period": {
+        "zh": "2020.09 入学",
+        "en": "Entered Sep 2020"
+      },
+      "institution": {
+        "zh": "国防科技大学",
+        "en": "National University of Defense Technology"
+      },
+      "qualification": {
+        "zh": "管理科学与工程博士",
+        "en": "Ph.D. in Management Science and Engineering"
+      },
+      "detail": {
+        "zh": "博士导师：谭跃进教授、赵翔教授",
+        "en": "Supervisors: Prof. Yuejin Tan and Prof. Xiang Zhao"
+      }
+    },
+    {
+      "period": {
+        "zh": "2024.03—2025.09",
+        "en": "Mar 2024—Sep 2025"
+      },
+      "institution": {
+        "zh": "荷语鲁汶大学（KU Leuven），比利时",
+        "en": "KU Leuven, Belgium"
+      },
+      "qualification": {
+        "zh": "国家公派博士联合培养",
+        "en": "CSC-funded visiting doctoral researcher"
+      },
+      "detail": {
+        "zh": "计算机科学；海外导师：Anastasia Dimou 教授",
+        "en": "Computer Science; supervisor: Prof. Anastasia Dimou"
+      }
+    },
+    {
+      "period": {
+        "zh": "2016.09—2020.06",
+        "en": "Sep 2016—Jun 2020"
+      },
+      "institution": {
+        "zh": "东北林业大学",
+        "en": "Northeast Forestry University"
+      },
+      "qualification": {
+        "zh": "工业工程本科",
+        "en": "Undergraduate degree in Industrial Engineering"
+      },
+      "detail": {
+        "zh": "工程技术学院",
+        "en": "College of Engineering and Technology"
+      }
+    }
+  ],
+  "honors": [
+    {
+      "year": 2024,
+      "title": {
+        "zh": "国家奖学金（博士研究生）",
+        "en": "National Scholarship for Doctoral Students"
+      },
+      "organization": {
+        "zh": "中华人民共和国教育部",
+        "en": "Ministry of Education of China"
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "zh": "F5000 中国精品科技期刊顶尖学术论文",
+        "en": "F5000 — Top Articles in Outstanding Science and Technology Journals of China"
+      },
+      "organization": {
+        "zh": "中国科学技术信息研究所",
+        "en": "Institute of Scientific and Technical Information of China"
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "zh": "优秀博士学员",
+        "en": "Outstanding Doctoral Student"
+      },
+      "organization": {
+        "zh": "国防科技大学",
+        "en": "National University of Defense Technology"
+      }
+    },
+    {
+      "year": 2023,
+      "title": {
+        "zh": "优秀博士学员（院级）",
+        "en": "Outstanding Doctoral Student (College Level)"
+      },
+      "organization": {
+        "zh": "国防科技大学",
+        "en": "National University of Defense Technology"
+      }
+    },
+    {
+      "year": 2022,
+      "title": {
+        "zh": "CCF 量子计算编程挑战赛三等奖",
+        "en": "Third Prize, CCF Quantum Computing Programming Challenge"
+      },
+      "organization": {
+        "zh": "中国计算机学会（CCF）",
+        "en": "China Computer Federation (CCF)"
+      }
+    },
+    {
+      "year": 2020,
+      "title": {
+        "zh": "优秀毕业生",
+        "en": "Outstanding Graduate"
+      },
+      "organization": {
+        "zh": "东北林业大学",
+        "en": "Northeast Forestry University"
+      }
+    },
+    {
+      "year": 2019,
+      "title": {
+        "zh": "国家奖学金（本科生）",
+        "en": "National Scholarship for Undergraduate Students"
+      },
+      "organization": {
+        "zh": "中华人民共和国教育部",
+        "en": "Ministry of Education of China"
+      }
+    }
+  ],
+  "contact": {
+    "intro": {
+      "zh": "欢迎围绕神经符号学习与推理、不确定性量化、可信人工智能及复杂产品需求分析开展学术交流与合作。",
+      "en": "I welcome academic exchange and collaboration on neuro-symbolic reasoning, uncertainty quantification, trustworthy AI and requirements analysis for complex products."
+    },
+    "email": "mashuang9707@163.com",
+    "googleScholar": "",
+    "orcid": "",
+    "researchGate": "",
+    "facultyPage": "",
+    "phone": "18660618302"
+  }
+}

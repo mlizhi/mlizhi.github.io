@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mlizhi.github.io/sitemap.xml
